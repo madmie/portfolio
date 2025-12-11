@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Siti Nuralya — Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="theme-dark">
+
+  <!-- Loading Screen -->
+  <div id="loading-screen">
+    <div class="loader-wrap">
+      <div class="loader"></div>
+      <div class="loader-text">Loading...</div>
+    </div>
+  </div>
+
+  <!-- Floating Particles Background -->
+  <canvas id="particles-canvas"></canvas>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="header-left">
+      <img src="image/logo.png" alt="Logo" class="logo-img">
+    </div>
+
+    <div class="header-center">
+      <nav class="nav-links">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+
+    <div class="header-right">
+      <button id="theme-toggle-desktop" class="icon-btn">🌗</button>
+    </div>
+  </header>
+
+  <!-- Main -->
+  <main>
+    <!-- Hero Section -->
+    <section id="home" class="section hero reveal">
+      <div class="hero-left">
+        <h1 class="headline">Hi — I'm <span class="accent">Siti Nuralya</span></h1>
+        <p class="lead">Bachelor of Computer Science (Software Development) with Honours</p>
+        <div class="controls">
+          <a class="btn primary ripple" href="#projects">View Projects</a>
+          <a class="btn ghost ripple" href="https://wa.me/60123456789" target="_blank">Contact me</a>
+        </div>
+        <div class="meta">
+          <span id="clock" class="clock"></span>
+          <span class="location">Bangi, Malaysia</span>
+        </div>
+        <div class="social-links">
+          <a href="https://linkedin.com/in/username" target="_blank">LinkedIn</a>
+          <a href="https://github.com/username" target="_blank">GitHub</a>
+          <a href="https://twitter.com/username" target="_blank">Twitter</a>
+        </div>
+      </div>
+      <div class="hero-right">
+        <figure class="portrait">
+          <img src="image/photo.png" alt="Portrait of Siti Nuralya">
+        </figure>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section reveal">
+      <h2>About Me</h2>
+      <article>
+        <p>I am a 3rd-year Bachelor of Computer Science student specializing in Software Development at UTeM. I focus on building practical and user-friendly digital solutions combining technical skills with values like integrity, commitment, and accountability. I have experience in programming, databases, and UI design, approaching every project with curiosity and dedication.</p>
+      </article>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="section reveal">
+      <h2>Projects</h2>
+      <div class="grid">
+        <article class="card reveal-item project-card" data-title="Workshop 1" data-desc="Modern personal portfolio with animations and light/dark mode." data-img="https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80">
+          <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80" alt="">
+          <h3>Workshop 1</h3>
+        </article>
+        <article class="card reveal-item project-card" data-title="Bazaar App" data-desc="E-commerce UI prototype with localStorage cart." data-img="https://images.unsplash.com/photo-1472214103451-9374bd1c798e?q=80">
+          <img src="https://images.unsplash.com/photo-1472214103451-9374bd1c798e?q=80" alt="">
+          <h3>Bazaar App</h3>
+        </article>
+        <article class="card reveal-item project-card" data-title="Workshop 1" data-desc="Modern personal portfolio with animations and light/dark mode." data-img="https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80">
+          <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80" alt="">
+          <h3>Workshop 1</h3>
+        </article>
+      </div>
+    </section>
+
+    <!-- Skills & Grade Section -->
+<section id="skills" class="section reveal">
+  <h2 class="section-title">Skills & Grade</h2>
+
+  <div class="card-set">
+    <!-- Skills Card -->
+    <div class="skill-card">
+      <div class="card-title">
+        <h3>Skills</h3>
+      </div>
+      <ul class="skills-list">
+        <li>HTML5</li>
+        <li>CSS3</li>
+        <li>JavaScript</li>
+        <li>React</li>
+      </ul>
+    </div>
+
+    <!-- Grade / Experience Card -->
+    <div class="skill-card">
+      <div class="card-title">
+        <h3>Grade</h3>
+      </div>
+      <div class="counter" data-target="3.85">0</div>
+      <span>Bachelor Degree (current pngk)</span>
+      <div class="counter" data-target="3.79">0</div>
+      <span>Matriculation</span>
+    </div>
+  </div>
+</section>
+
+    <!-- Certificates -->
+    <section id="certificates" class="section reveal">
+      <h2>Certificates</h2>
+      <div class="grid">
+        <article class="card reveal-item">
+          <img src="image/certificate1.jpg" alt="JS Certificate">
+          <h3>JavaScript Foundations</h3>
+          <p>FreeCodeCamp, 2024</p>
+        </article>
+        <article class="card reveal-item">
+          <img src="image/certificate2.jpg" alt="Responsive Web Design">
+          <h3>Responsive Web Design</h3>
+          <p>Coursera, 2023</p>
+        </article>
+        <article class="card reveal-item">
+          <img src="image/certificate3.jpg" alt="UI/UX Design">
+          <h3>UI/UX Design Basics</h3>
+          <p>Google, 2022</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Education -->
+    <section id="education" class="section reveal">
+      <h2>Education</h2>
+      <div class="timeline">
+        <div class="timeline-item">
+          <h3>Bachelor of Computer Science</h3>
+          <p>Universiti Teknikal Malaysia Melaka</p>
+          <span>2023</span>
+        </div>
+        <div class="timeline-item">
+          <h3>Computer Science</h3>
+          <p>Penang Matriculation College</p>
+          <span>2021</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section reveal">
+      <h2>Contact</h2>
+      <p>Connect with me via WhatsApp:</p>
+      <a class="btn primary ripple" href="https://wa.me/60176602526" target="_blank">Message Me</a>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <small>© <span id="year"></span> Siti Nuralya</small>
+  </footer>
+
+  <!-- Project Modal -->
+  <div id="project-modal" class="modal">
+    <div class="modal-content">
+      <span id="close-modal" class="modal-close">✕</span>
+      <h3 id="modal-title"></h3>
+      <img id="modal-img" src="" alt="">
+      <p id="modal-desc"></p>
+    </div>
+  </div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
